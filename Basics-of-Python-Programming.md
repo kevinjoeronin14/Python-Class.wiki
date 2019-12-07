@@ -103,7 +103,8 @@ so we can assign out own space by:
 o/p:- '        python'
 
 "%-8a" % "python"
-o/p:- 'python        '
+o/p:- 'python        '        (- means spacing on left, without - means spacing on right)
+                               (s-string,d-decimal,f-float)
 
 for i in range(4,11):
 print("%-4d%14d"  % (i,10 ** i))
@@ -112,6 +113,20 @@ o/p:-
 5         100000
 6        1000000
 etc.......
+
+
+import math
+math.pi
+o/p:-3.141592.....
+
+formating the pi value by how much value should be displayed after the decimal point
+"%.2f" % math.pi
+o/p:- '3.14'
+
+data=123.456789
+"%.2f" % data
+o/p:- 123.45
+
 
          
 
