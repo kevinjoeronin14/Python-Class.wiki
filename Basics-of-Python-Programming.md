@@ -3,10 +3,10 @@ Basics on Python By Radhakrishnan Sir
 
 7/12/19
 
-To Print :- print("Welcome")
-variable:naming a storage space
-variable should start witha an alphabet but cn end with a number
-special character like(-+,etc...) are not allowed but can use underscore (reg_no)
+To Print :- print("Welcome") .
+variable:naming a storage space .
+variable should start witha an alphabet but can end with a number .
+special character like(-+,etc...) are not allowed but can use underscore (reg_no) .
 a variable can be started with underscore(_regno)
 a=10
 b=20
